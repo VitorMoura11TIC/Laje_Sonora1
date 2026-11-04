@@ -18,7 +18,7 @@
 body {
     background-color: var(--concreto);
     color: var(--tinta);
-    font: var(--fonte-texto);
+    font-family: var(--fonte-texto);
     font-size: 17px;
     line-height: 1.55;
 }
@@ -28,7 +28,7 @@ a {
 }
 
 h1, h2, h3 {
-    font: var(--fonte-cartaz);
+    font-family: var(--fonte-cartaz);
     font-weight: 900;
     line-height: 0.95;
 }
@@ -47,7 +47,7 @@ h1, h2, h3 {
 }
 
 .logo {
-    font: var(--fonte-cartaz);
+    font-family: var(--fonte-cartaz);
     font-size: 34px;
     font-weight: 900;
     text-decoration: none;
@@ -120,7 +120,7 @@ h1, h2, h3 {
     padding-left: 28px;
     padding-right: 28px;
     border: none;
-    font: var(--fonte-texto);
+    font-family: var(--fonte-texto);
     font-size: 17px;
     cursor: pointer;
 }
@@ -197,11 +197,11 @@ h1, h2, h3 {
 .passo {
     border-top: 6px solid var(--tinta);
     padding-top: 20px;
-   flex: 1;
+    flex: 1;
 }
 
 .passo-numero {
-    font: var(--fonte-cartaz);
+    font-family: var(--fonte-cartaz);
     font-size: 96px;
     font-weight: 900;
     line-height: 1;
@@ -230,7 +230,7 @@ h1, h2, h3 {
 }
 
 .rodape h4 {
-    font: var(--fonte-cartaz);
+    font-family: var(--fonte-cartaz);
     font-size: 28px;
     color: var(--fita);
     margin-bottom: 12px;
