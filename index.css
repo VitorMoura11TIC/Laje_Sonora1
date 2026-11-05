@@ -75,7 +75,7 @@ h1, h2, h3 {
 
 .cartazes {
     margin-top: 16px;
-    display: inline-flex;
+    display: flex;
     gap: 16px;
 }
 
