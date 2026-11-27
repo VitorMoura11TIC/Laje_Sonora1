@@ -250,3 +250,12 @@ h1, h2, h3 {
     font-style: normal;
     font-variation-settings: "width" 100;
 }
+
+@media (max-width: 800px) {
+    .cartazes, .passos, .rodape-colunas {
+        flex-direction: column;
+    }
+    .cartaz-principal h1 {
+        font-size: 84px;
+    }
+}

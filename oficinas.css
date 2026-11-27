@@ -216,3 +216,18 @@ h1, h2, h3 {
     font-style: normal;
     font-variation-settings: "width" 100;
 }
+
+@media (max-width: 800px) {
+    .oficina, .rodape-colunas {
+        align-items: stretch;
+    }
+    .titulo-pagina {
+        font-size: 96px;
+    }
+    .oficina .foto {
+        max-width: 100%;
+    }
+    .oficina-detalhes {
+        max-width: 100%;
+    }
+}
